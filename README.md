@@ -187,10 +187,9 @@ The publicly released `grad_cam.py` script provides video-level 3D Grad-CAM visu
 The visualization identifies spatio-temporal regions contributing to a selected PH probability class. It is intended for qualitative model interpretation and does not represent an independent diagnostic measurement.
 
 ## 🔐 Data Availability and Privacy
+Patient-level clinical data, original DICOM files, **full-cohort source AVI videos**, model weights, and institution-specific data-processing pipelines are not included in this repository because of data privacy and institutional restrictions.
 
-Patient-level clinical data, original DICOM files, model weights, and institution-specific data-processing pipelines are not included in this repository because of data privacy and institutional restrictions.
-
-The repository provides publicly releasable code components for model implementation, examination-level video aggregation, and Grad-CAM visualization.
+The repository provides publicly releasable code components for model implementation, examination-level video aggregation, and Grad-CAM visualization, **together with de-identified illustrative example source AVI and Grad-CAM visualization videos archived in `heatmap.rar`.** Because full-cohort source videos cannot be publicly released, the selection criteria for Figure 5 cannot be independently verified from this public repository alone.
 
 Users should only apply the scripts to appropriately de-identified data and comply with applicable institutional and regulatory requirements.
 
