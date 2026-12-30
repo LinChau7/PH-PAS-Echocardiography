@@ -21,6 +21,7 @@ During inference, the model requires only TTE videos together with view and moda
 ├── ph_pas_public_train.py
 ├── patient_aggregation.py
 ├── grad_cam.py
+├── heatmap.rar
 ├── requirements.txt
 ├── .gitignore
 └── README.md
